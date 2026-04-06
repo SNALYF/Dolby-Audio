@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# uv
+.uv/
+
+# Pipeline runtime artifacts
+work/
+hrtf/
+
+# Audio files (usually large)
+*.wav
+*.mp3
+*.flac
+*.aac
+*.ogg
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code settings
+.claude/
